@@ -229,7 +229,6 @@ export default function AboutUsPage() {
                                                 {"I love building businesses and my entrepreneurial journey started ten years ago in the garment manufacturing industry and later in the FMCG sector with a successful franchise of La Pinoz."}
                                             </blockquote>
                                         </div>
-
                                         <div className="space-y-4">
                                             <div className="flex items-center gap-3">
                                                 <FaChartLine className="w-5 h-5 text-[#C8D8F1]" />
