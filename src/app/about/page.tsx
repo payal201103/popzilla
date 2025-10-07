@@ -99,7 +99,7 @@ export default function AboutUsPage() {
                             <div>
                                 <h3 className="text-2xl font-bold text-[#2A2A2A] mb-4">Making Eating Fruits Exciting for Kids</h3>
                                 <p className="text-lg text-[#2A2A2A]/70 leading-relaxed mb-6">
-                                    Popzilla was started with a mission to make eating fruits more exciting for kids! We believe that healthy eating should never be boring - that's why we transform real fruits into delightful popsicles and gelatos that children absolutely love.
+                                    Popzilla was started with a mission to make eating fruits more exciting for kids! We believe that healthy eating should never be boring - that is why we transform real fruits into delightful popsicles and gelatos that children absolutely love.
                                 </p>
                                 <div className="flex items-center gap-4">
                                     <div className="w-12 h-12 bg-gradient-to-r from-[#CFB5D9] to-[#C8D8F1] rounded-full flex items-center justify-center">
@@ -185,12 +185,12 @@ export default function AboutUsPage() {
                                     </div>
 
                                     <div>
-                                        <div className="mb-8">
-                                            <FaQuoteLeft className="w-12 h-12 text-[#CFB5D9] mb-4" />
-                                            <blockquote className="text-2xl font-medium text-[#2A2A2A] leading-relaxed mb-6">
-                                                "I quit a comfortable job to build a brand that I truly believe in. Through Popzilla, we intend to serve popsicles of the highest quality and create fruity memories with our customers!"
-                                            </blockquote>
-                                        </div>
+                                       <div className="mb-8">
+  <FaQuoteLeft className="w-12 h-12 text-[#CFB5D9] mb-4" />
+  <blockquote className="text-2xl font-medium text-[#2A2A2A] leading-relaxed mb-6">
+    {"I quit a comfortable job to build a brand that I truly believe in. Through Popzilla, we intend to serve popsicles of the highest quality and create fruity memories with our customers!"}
+  </blockquote>
+</div>
 
                                         <div className="space-y-4">
                                             <div className="flex items-center gap-3">
@@ -226,7 +226,7 @@ export default function AboutUsPage() {
                                         <div className="mb-8">
                                             <FaQuoteLeft className="w-12 h-12 text-[#C8D8F1] mb-4" />
                                             <blockquote className="text-2xl font-medium text-[#2A2A2A] leading-relaxed mb-6">
-                                                "I love building businesses and my entrepreneurial journey started ten years ago in the garment manufacturing industry and later in the FMCG sector with a successful franchise of La Pinoz."
+                                                {"I love building businesses and my entrepreneurial journey started ten years ago in the garment manufacturing industry and later in the FMCG sector with a successful franchise of La Pinoz."}
                                             </blockquote>
                                         </div>
 

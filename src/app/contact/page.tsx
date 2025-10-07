@@ -36,7 +36,7 @@ export default function ContactUs() {
                             Contact Popzilla
                         </h1>
                         <p className="text-lg sm:text-xl text-[#2A2A2A]/80 opacity-90 max-w-2xl mx-auto">
-                            Reach out for inquiries about our popsicles, gelatos, or franchise opportunities. We're here to help!
+                            Reach out for inquiries about our popsicles, gelatos, or franchise opportunities. We are here to help!
                         </p>
                     </div>
                 </div>
@@ -50,7 +50,7 @@ export default function ContactUs() {
                             Get in Touch
                         </h1>
                         <p className="text-[#2A2A2A]/70 mt-4 max-w-2xl mx-auto">
-                            We'd love to hear from you! Whether you have questions about our products, want to provide feedback, or are interested in franchise opportunities, feel free to reach out.
+                            We would love to hear from you! Whether you have questions about our products, want to provide feedback, or are interested in franchise opportunities, feel free to reach out.
                         </p>
                     </div>
 
