@@ -1,7 +1,7 @@
 'use client'
 
-import React, { useState } from 'react'
-import { FaHeart, FaLeaf, FaUsers, FaStar, FaRocket, FaHandshake, FaAward, FaGlobe, FaQuoteLeft, FaIceCream, FaChartLine } from "react-icons/fa";
+import { useState } from 'react';
+import { FaChartLine, FaGlobe, FaHandshake, FaHeart, FaLeaf, FaQuoteLeft } from "react-icons/fa";
 
 // const milestones = [
 //     {
