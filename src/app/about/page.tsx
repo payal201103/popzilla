@@ -3,65 +3,65 @@
 import React, { useState } from 'react'
 import { FaHeart, FaLeaf, FaUsers, FaStar, FaRocket, FaHandshake, FaAward, FaGlobe, FaQuoteLeft, FaIceCream, FaChartLine } from "react-icons/fa";
 
-const milestones = [
-    {
-        year: "2021",
-        title: "The Beginning",
-        description: "Deepak quit his comfortable job to chase the dream of creating memorable fruity experiences",
-        icon: FaRocket
-    },
-    {
-        year: "2022",
-        title: "First Outlet",
-        description: "Launched our first outlet in Gujarat with real fruit popsicles and no chemicals policy",
-        icon: FaIceCream
-    },
-    {
-        year: "2023",
-        title: "Community Growth",
-        description: "Expanded to multiple locations, building warm spaces for families and friends",
-        icon: FaUsers
-    },
-    {
-        year: "2024",
-        title: "Festival Success",
-        description: "Huge success at Taste of Vadodara - the biggest food festival with repeat customers",
-        icon: FaAward
-    },
-    {
-        year: "2025",
-        title: "Global Vision",
-        description: "Expanding globally with franchise opportunities, bringing Popzilla to the world",
-        icon: FaGlobe
-    }
-];
+// const milestones = [
+//     {
+//         year: "2021",
+//         title: "The Beginning",
+//         description: "Deepak quit his comfortable job to chase the dream of creating memorable fruity experiences",
+//         icon: FaRocket
+//     },
+//     {
+//         year: "2022",
+//         title: "First Outlet",
+//         description: "Launched our first outlet in Gujarat with real fruit popsicles and no chemicals policy",
+//         icon: FaIceCream
+//     },
+//     {
+//         year: "2023",
+//         title: "Community Growth",
+//         description: "Expanded to multiple locations, building warm spaces for families and friends",
+//         icon: FaUsers
+//     },
+//     {
+//         year: "2024",
+//         title: "Festival Success",
+//         description: "Huge success at Taste of Vadodara - the biggest food festival with repeat customers",
+//         icon: FaAward
+//     },
+//     {
+//         year: "2025",
+//         title: "Global Vision",
+//         description: "Expanding globally with franchise opportunities, bringing Popzilla to the world",
+//         icon: FaGlobe
+//     }
+// ];
 
-const values = [
-    {
-        icon: FaLeaf,
-        title: "Pure & Natural",
-        description: "We use only real fruit pulp with no added chemicals or artificial flavors. Every bite is authentic and healthy.",
-        gradient: "from-green-400 to-green-600"
-    },
-    {
-        icon: FaHeart,
-        title: "Community First",
-        description: "Creating warm spaces where people of all ages can come together and relive precious childhood memories.",
-        gradient: "from-pink-400 to-pink-600"
-    },
-    {
-        icon: FaUsers,
-        title: "Inclusive Joy",
-        description: "Who says only kids enjoy popsicles? We welcome all ages and walks of life with equal enthusiasm.",
-        gradient: "from-blue-400 to-blue-600"
-    },
-    {
-        icon: FaStar,
-        title: "Quality Promise",
-        description: "High-quality products at affordable prices - making premium treats accessible to everyone in the community.",
-        gradient: "from-yellow-400 to-orange-500"
-    }
-];
+// const values = [
+//     {
+//         icon: FaLeaf,
+//         title: "Pure & Natural",
+//         description: "We use only real fruit pulp with no added chemicals or artificial flavors. Every bite is authentic and healthy.",
+//         gradient: "from-green-400 to-green-600"
+//     },
+//     {
+//         icon: FaHeart,
+//         title: "Community First",
+//         description: "Creating warm spaces where people of all ages can come together and relive precious childhood memories.",
+//         gradient: "from-pink-400 to-pink-600"
+//     },
+//     {
+//         icon: FaUsers,
+//         title: "Inclusive Joy",
+//         description: "Who says only kids enjoy popsicles? We welcome all ages and walks of life with equal enthusiasm.",
+//         gradient: "from-blue-400 to-blue-600"
+//     },
+//     {
+//         icon: FaStar,
+//         title: "Quality Promise",
+//         description: "High-quality products at affordable prices - making premium treats accessible to everyone in the community.",
+//         gradient: "from-yellow-400 to-orange-500"
+//     }
+// ];
 
 export default function AboutUsPage() {
     const [activeFounder, setActiveFounder] = useState('deepak');

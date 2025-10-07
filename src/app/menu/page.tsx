@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
-import { FaIceCream, FaSearch, FaLeaf, FaHeart, FaStar, FaMapMarkerAlt } from 'react-icons/fa'
+import { FaIceCream, FaSearch, FaLeaf, FaStar, FaMapMarkerAlt } from 'react-icons/fa'
 import { CgIcecream } from 'react-icons/cg'
 import { CiCoffeeCup } from 'react-icons/ci'
 import { LuIceCreamBowl } from 'react-icons/lu'
@@ -233,7 +233,7 @@ const menuCategories: MenuCategory[] = [
 
 
 
-const FALLBACK_IMAGE = '/product/fallback.png'
+// const FALLBACK_IMAGE = '/product/fallback.png'
 
 export default function PopzillaMenu() {
     const [activeCategory, setActiveCategory] = useState('popsicles')

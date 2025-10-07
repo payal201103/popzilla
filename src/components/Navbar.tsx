@@ -62,7 +62,7 @@ const Navbar = () => {
                         <div className="hidden lg:flex items-center space-x-6">
                             {[
                                 // { name: 'Gallery', href: '/gallery' },
-                                { name: 'menu', href: '/menu' },
+                                { name: 'Menu', href: '/menu' },
                                 { name: 'Contact', href: '/contact' }
                             ].map((item) => (
                                 <Link

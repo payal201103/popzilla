@@ -110,17 +110,17 @@ export default function PopzillaFAQ() {
     const [activeCategory, setActiveCategory] = useState('Products')
     const [openQuestions, setOpenQuestions] = useState<Record<string, boolean>>({})
 
-    interface Question {
-        question: string
-        answer: string
-    }
+    // interface Question {
+    //     question: string
+    //     answer: string
+    // }
 
-    interface Category {
-        id: number
-        category: string
-        icon: React.ComponentType
-        questions: Question[]
-    }
+    // interface Category {
+    //     id: number
+    //     category: string
+    //     icon: React.ComponentType
+    //     questions: Question[]
+    // }
 
     interface OpenQuestions {
         [key: string]: boolean

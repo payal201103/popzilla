@@ -2,31 +2,31 @@
 'use client'
 
 import React from 'react'
-import { FaStore, FaDollarSign, FaChartLine, FaHandshake, FaGlobe } from "react-icons/fa";
+import { FaStore, FaChartLine, FaHandshake, FaGlobe } from "react-icons/fa";
 
-const investmentDetails = [
-    {
-        icon: FaDollarSign,
-        title: "Factory Setup",
-        cost: "$15,650",
-        description: "Complete factory setup with machinery and equipment",
-        space: "800-1000 sq. ft."
-    },
-    {
-        icon: FaStore,
-        title: "Outlet Setup",
-        cost: "$16,000",
-        description: "Full outlet setup with trendy ambiance and equipment",
-        space: "300-500 sq. ft."
-    },
-    {
-        icon: FaDollarSign,
-        title: "Raw Materials",
-        cost: "$5,500",
-        description: "Initial raw material inventory for smooth operations",
-        space: "Included"
-    }
-];
+// const investmentDetails = [
+//     {
+//         icon: FaDollarSign,
+//         title: "Factory Setup",
+//         cost: "$15,650",
+//         description: "Complete factory setup with machinery and equipment",
+//         space: "800-1000 sq. ft."
+//     },
+//     {
+//         icon: FaStore,
+//         title: "Outlet Setup",
+//         cost: "$16,000",
+//         description: "Full outlet setup with trendy ambiance and equipment",
+//         space: "300-500 sq. ft."
+//     },
+//     {
+//         icon: FaDollarSign,
+//         title: "Raw Materials",
+//         cost: "$5,500",
+//         description: "Initial raw material inventory for smooth operations",
+//         space: "Included"
+//     }
+// ];
 
 const benefits = [
     {
