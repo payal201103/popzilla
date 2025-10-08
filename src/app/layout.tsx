@@ -37,7 +37,9 @@ export default function RootLayout({
           backgroundRepeat: 'no-repeat',
           backgroundAttachment: 'fixed',
           minHeight: '100vh',
-          opacity:"100%"
+          minWidth:'full',
+          filter:"blur(0px)",
+          // opacity:"100%"
         }}
       >
         <Navbar />

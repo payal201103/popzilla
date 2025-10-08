@@ -353,19 +353,19 @@ export default function PopzillaMenu() {
                                                 <img
                                                     src={item.image}
                                                     alt={item.name}
-                                                    className="w-full h-full object-cover rounded-t-3xl transition-all duration-300 group-hover:scale-105 group-hover:brightness-75"
+                                                    className="w-full h-full object-cover rounded-t-3xl transition-all duration-300 group-hover:scale-105 group-hover:brightness-90"
                                                     loading="lazy"
                                                 />
                                             ) : (
-                                                <div className="w-full h-full flex items-center justify-center bg-gray-200 rounded-t-3xl transition-all duration-300 group-hover:scale-105 group-hover:brightness-75">
-                                                    <FaIceCream className="text-[#CFB5D9] text-4xl" aria-hidden="true" />
+                                                <div className="w-full h-full flex items-center justify-center bg-gray-200 rounded-t-3xl">
+                                                    <FaIceCream className="text-purple-300 text-4xl" aria-hidden="true" />
                                                 </div>
                                             )}
                                         </div>
-                                        <div className="absolute inset-0 flex flex-col justify-center items-center p-6 text-center transition-all duration-300 opacity-0 group-hover:opacity-100 bg-gradient-to-b from-transparent to-[#CFB5D9]/20">
-                                            <h3 className="text-xl font-bold text-[#2A2A2A] mb-3">{item.name}</h3>
-                                            <span className="text-2xl font-bold text-[#2A2A2A]">{item.price}</span>
-                                            <p className="text-[#2A2A2A]/70 leading-relaxed mt-2">{item.description}</p>
+                                        <div className="p-6">
+                                            <h3 className="text-xl font-bold text-gray-900 mb-2">{item.name}</h3>
+                                            <p className="text-gray-600 text-sm mb-3">{item.description}</p>
+                                            <span className="text-2xl font-bold text-[#b88dc9]">{item.price}</span>
                                         </div>
                                     </div>
                                 </div>
@@ -395,96 +395,7 @@ export default function PopzillaMenu() {
                             </div>
                         </div>
                     </div>
-
-                    {/* <div className="grid md:grid-cols-2 gap-8 mb-16">
-                        <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 border border-[#CFB5D9]/20 hover:border-[#CFB5D9]/40 hover:shadow-xl transition-all duration-300">
-                            <h3 className="text-2xl font-bold text-[#2A2A2A] mb-6 flex items-center gap-3">
-                                <FaIceCream className="w-6 h-6 text-[#CFB5D9]" aria-hidden="true" />
-                                Popsicle Production
-                            </h3>
-                            <div className="space-y-4">
-                                <div className="flex justify-between items-center">
-                                    <span className="text-[#2A2A2A]/70">Per Hour</span>
-                                    <span className="font-bold text-[#2A2A2A]">200 Popsicles</span>
-                                </div>
-                                <div className="flex justify-between items-center">
-                                    <span className="text-[#2A2A2A]/70">Per Day</span>
-                                    <span className="font-bold text-[#2A2A2A]">1600-2000 Popsicles</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 border border-[#CFB5D9]/20 hover:border-[#CFB5D9]/40 hover:shadow-xl transition-all duration-300">
-                            <h3 className="text-2xl font-bold text-[#2A2A2A] mb-6 flex items-center gap-3">
-                                <FaHeart className="w-6 h-6 text-[#C8D8F1]" aria-hidden="true" />
-                                Gelato Production
-                            </h3>
-                            <div className="space-y-4">
-                                <div className="flex justify-between items-center">
-                                    <span className="text-[#2A2A2A]/70">Per Hour</span>
-                                    <span className="font-bold text-[#2A2A2A]">10-12 Kg</span>
-                                </div>
-                                <div className="flex justify-between items-center">
-                                    <span className="text-[#2A2A2A]/70">Per Day</span>
-                                    <span className="font-bold text-[#2A2A2A]">100-120 Kg</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div> */}
                 </div>
-
-                {/* <div className='relative z-10 max-w-7xl mx-auto '>
-                    <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 border border-[#CFB5D9]/20 shadow-xl">
-                        <div className="text-center mb-12">
-                            <h3 className="text-3xl font-bold text-[#2A2A2A] mb-4">What Our Customers Say</h3>
-                            <p className="text-[#2A2A2A]/70">From Taste of Vadodara - the biggest food festival</p>
-                        </div>
-
-                        <div className="grid md:grid-cols-3 gap-8">
-                            <div className="text-center group">
-                                <div className="w-16 h-16 mx-auto mb-6 bg-gradient-to-r from-[#CFB5D9] to-[#C8D8F1] rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                    <FaStar className="w-8 h-8 text-white" aria-hidden="true" />
-                                </div>
-                                <blockquote className="text-lg font-medium text-[#2A2A2A] mb-4">
-                                    "Fruitier and pulpier than most other brands"
-                                </blockquote>
-                                <div className="flex justify-center gap-1">
-                                    {[1, 2, 3, 4, 5].map((star) => (
-                                        <FaStar key={star} className="w-4 h-4 text-[#F5C07A]" aria-hidden="true" />
-                                    ))}
-                                </div>
-                            </div>
-
-                            <div className="text-center group">
-                                <div className="w-16 h-16 mx-auto mb-6 bg-gradient-to-r from-[#C8D8F1] to-[#A9C4A8] rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                    <FaHeart className="w-8 h-8 text-white" aria-hidden="true" />
-                                </div>
-                                <blockquote className="text-lg font-medium text-[#2A2A2A] mb-4">
-                                    "Juiciest popsicles at the most affordable prices"
-                                </blockquote>
-                                <div className="flex justify-center gap-1">
-                                    {[1, 2, 3, 4, 5].map((star) => (
-                                        <FaStar key={star} className="w-4 h-4 text-[#F5C07A]" aria-hidden="true" />
-                                    ))}
-                                </div>
-                            </div>
-
-                            <div className="text-center group">
-                                <div className="w-16 h-16 mx-auto mb-6 bg-gradient-to-r from-[#A9C4A8] to-[#F5C07A] rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                    <FaLeaf className="w-8 h-8 text-white" aria-hidden="true" />
-                                </div>
-                                <blockquote className="text-lg font-medium text-[#2A2A2A] mb-4">
-                                    "Freshest popsicle brand in the market!"
-                                </blockquote>
-                                <div className="flex justify-center gap-1">
-                                    {[1, 2, 3, 4, 5].map((star) => (
-                                        <FaStar key={star} className="w-4 h-4 text-[#F5C07A]" aria-hidden="true" />
-                                    ))}
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div> */}
             </section>
         </div>
     )
